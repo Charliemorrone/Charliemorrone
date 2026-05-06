@@ -6,7 +6,7 @@ My primary focus right now is on Multi-Agent Orchestration Systems, Unique Autom
 
 I’m a full stack engineer based in San Francisco, CA. 
 
-Currently building the next billion dollar SAAS...which will remain a private repo and make $0
+My company creates systems to help companies integrate AI agents into their company. 
 
 If you see me at a hackathon, or speaking at an AI event, come say hi, tell me the best piece of software ever created, and why. 
 
