@@ -2,7 +2,7 @@ What's up! I'm Charlie
 
 Full Stack SWE based in San Francisco, CA.
 
-Primary programming languages are(were) Python, Java, Java Script and TypeScript, and...increasingly...English
+Primary programming languages are (were..does anyone even hardcode anymore?) Python, Java, Java Script and TypeScript, and...increasingly...English
 
 Primary focuses right now: 
 -Agent Optimization (Multi-Agent Orchestration Systems, Second Brain RAG systems, skill swapping, finding the best harness, etc.)
