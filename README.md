@@ -1,16 +1,17 @@
-Hey there! I’m Charlie! 
+What's up! I'm Charlie
 
-My primary programming languages are Python, Java, Java Script and TypeScript, and...English duh
+Full Stack SWE based in San Francisco, CA.
 
-My primary focus right now is on Multi-Agent Orchestration Systems, Unique Automation Development, Graph-Based Computation, Agent Quant Trading, Local Agent Harnesses, and...lots more.
+Primary programming languages are(were) Python, Java, Java Script and TypeScript, and...increasingly...English
 
-I’m a full stack engineer based in San Francisco, CA. 
+Primary focuses right now: 
+-Agent Optimization (Multi-Agent Orchestration Systems, Second Brain RAG systems, skill swapping, finding the best harness, etc.)
+-Ongoing memory optimization (LLM memory, not compute) 
 
-My company creates systems to help companies integrate AI agents into their company. 
+Also play around with some Graph-Based Computation, Agent Quant Trading, and...lots more.
 
-If you see me at a hackathon, or speaking at an AI event, come say hi, tell me the best piece of software ever created, and why. 
+My independent company (away from career SWE), creates systems to help companies integrate AI into their current stack.
 
-Email me if you have questions, or check out  my website for more info on my projects. 
-
-The future is for the builders! Let's get it!
-
+If you see me at a hackathon, or speaking at an AI event, come say hi and tell me the best piece of software ever created, and why. 
+ 
+The future is for the builders...race is on
