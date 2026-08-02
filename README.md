@@ -14,4 +14,4 @@ My independent company (away from career SWE), creates systems to help companies
 
 If you see me at a hackathon, or speaking at an AI event, come say hi and tell me the best piece of software ever created, and why. 
  
-The future is for the builders...race is on
+The future is for the builders...the race is on
