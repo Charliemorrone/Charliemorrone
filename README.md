@@ -2,13 +2,13 @@ What's up! I'm Charlie
 
 Full Stack SWE based in San Francisco, CA.
 
-Primary programming languages are (were..does anyone even hardcode anymore?) Python, Java, Java Script and TypeScript, and...increasingly...English
+Primary programming languages are Python, Java, Java Script and TypeScript
 
 Primary focuses right now: 
--Agent Optimization (Multi-Agent Orchestration Systems, Second Brain RAG systems, skill swapping, finding the best harness, etc.)
--Ongoing memory optimization (LLM memory, not compute) 
+-Agent Optimization (Multi-Agent Orchestration Systems, Second Brain RAG systems, skill swapping, custom harness, eval etc.)
+-Ongoing memory optimization (across long running systems. Trying to answer: How do we build persistent long term memory solutions? 
 
-Also play around with some Graph-Based Computation, Agent Quant Trading, and...lots more.
+Have also played around with some Graph-Based Computation, Agent Quant Trading, and lots more.
 
 My independent company (away from career SWE), creates systems to help companies integrate AI into their current stack.
 
